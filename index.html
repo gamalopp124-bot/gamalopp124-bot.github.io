@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Do USCIS Receipt Numbers Work?</title>
+  <meta name="description" content="A thorough 3,000-word guide explaining how USCIS receipt numbers work, what service center prefixes mean, how to track case status online, and how to handle delays.">
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --ink: #18222d;
+      --subtle: #52606d;
+      --brand: #0b6e4f;
+      --brand-dark: #074f38;
+      --line: #d9e2ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+      font-size: 18px;
+    }
+    .topbar {
+      background: var(--brand-dark);
+      color: #ffffff;
+      padding: 0.75rem 1.5rem;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+    .hero {
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      padding: 3rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 820px;
+      margin: 0 auto 0.9rem;
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .hero .subtitle {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--subtle);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 1.05rem;
+    }
+    .container {
+      max-width: 840px;
+      margin: 2.25rem auto 3.5rem;
+      background: var(--card);
+      padding: 2.5rem clamp(1.25rem, 4vw, 3.25rem);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    h2, h3 {
+      font-family: system-ui, -apple-system, sans-serif;
+      color: var(--brand-dark);
+    }
+    h2 {
+      margin-top: 2.6rem;
+      font-size: 1.55rem;
+      border-left: 4px solid var(--brand);
+      padding-left: 0.85rem;
+    }
+    h3 {
+      margin-top: 1.75rem;
+      font-size: 1.2rem;
+    }
+    figure {
+      margin: 2rem 0;
+      text-align: center;
+    }
+    figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+    }
+    figcaption {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.88rem;
+      color: var(--subtle);
+      margin-top: 0.55rem;
+    }
+    a {
+      color: var(--brand);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .note-box {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin: 1.8rem 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.98rem;
+    }
+    .diagram {
+      background: #102a43;
+      color: #f0f4f8;
+      padding: 1.25rem;
+      border-radius: 6px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.92rem;
+      overflow-x: auto;
+      margin: 1.5rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.75rem 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.94rem;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 0.85rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f0f4f8;
+      color: var(--ink);
+    }
+    ul, ol {
+      padding-left: 1.45rem;
+    }
+    li {
+      margin-bottom: 0.55rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.75rem 1rem 2.5rem;
+      color: var(--subtle);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">United States Immigration Reference &bull; Receipt Number &amp; Status Guide</div>
+
+  <section class="hero">
+    <h1>How Do USCIS Receipt Numbers Work?</h1>
+    <p class="subtitle">Everything applicants, families, and employers need to know about 13-character receipt codes, service center prefixes, online status tracking, and delay resolution.</p>
+  </section>
+
+  <main class="container">
+    <figure>
+      <img src="images/decoder.jpg" alt="Illustration of decoding an official government receipt notice with a magnifying glass">
+      <figcaption>Every USCIS Form I-797C receipt notice contains a structured 13-character identifier that maps your filing.</figcaption>
+    </figure>
+
+    <p>When you mail a thick stack of immigration forms to a United States Citizenship and Immigration Services (USCIS) Lockbox—or submit an application through an online portal—the waiting begins almost immediately. Whether your goal is securing a family-based green card on Form I-485, sponsoring a spouse via Form I-130, obtaining an Employment Authorization Document (EAD) on Form I-765, or applying for U.S. citizenship on Form N-400, one piece of information becomes more important than almost anything else during the months ahead: your <strong>13-character USCIS receipt number</strong>.</p>
+
+    <p>Most people treat that alphanumeric code as nothing more than a password to type into a search box. Yet those 13 characters are far from random. Each letter and digit encodes specific operational metadata about where your petition entered the federal system, which government fiscal year it belongs to, when it was logged, and how it is routed. Knowing how to read that code—and how to interpret the status messages tied to it—eliminates much of the guesswork that makes immigration waiting periods so stressful.</p>
+
+    <h2>1. Where Does a USCIS Receipt Number Come From?</h2>
+    <p>Every immigration benefit request starts with intake verification. After your package reaches a USCIS Lockbox or service center, intake officers confirm that the form edition is current, required signatures are present, and the enclosed check, money order, or credit card authorization (Form G-1450) clears successfully. Once payment clears and the file is registered in the agency's case management database, USCIS generates <strong>Form I-797C, Notice of Action</strong>.</p>
+
+    <p>Form I-797C is your official proof of filing. Printed near the top of the page is your unique 13-character receipt number. If you submitted multiple applications together—for example, a concurrent adjustment packet combining Form I-130, Form I-485, Form I-765, and Form I-131—each individual form receives its own separate Form I-797C and its own distinct receipt number. Never assume that tracking one number automatically tells you the status of the others.</p>
+
+    <h3>What Else Should You Check on Form I-797C?</h3>
+    <ul>
+      <li><strong>Received Date:</strong> The official calendar date USCIS received your filing. This date determines whether your case is within normal processing times.</li>
+      <li><strong>Priority Date:</strong> For quota-restricted categories, this date establishes your place in the Department of State Visa Bulletin line.</li>
+      <li><strong>Applicant &amp; Beneficiary Spelling:</strong> Confirm that every letter of your full legal name and your date of birth is accurate. Typographical errors caught early are far easier to fix than mistakes printed on a physical green card.</li>
+      <li><strong>Online Access Code (OAC):</strong> Many paper-filed applications also generate a separate notice containing an Online Access Code, allowing you to link the case to a myUSCIS digital account.</li>
+    </ul>
+
+    <h2>2. Breaking Down the 13 Characters of a Receipt Number</h2>
+    <p>A typical receipt number looks like <code>WAC2490145821</code> or <code>IOE0926184930</code>. Although the exact sequencing differs slightly between legacy regional center filings and modern electronic filings, the four-part structure reveals critical details about your case.</p>
+
+    <div class="diagram">
+Structure:  [ 3-Letter Prefix ]  [ 2-Digit Fiscal Year ]  [ 3-Digit Workday ]  [ 5-Digit Case Sequence ]
+Legacy:            LIN                    24                     142                    50819
+Electronic:        IOE                    09                     261                    84930
+    </div>
+
+    <h3>Segment 1: The Three-Letter Prefix (Processing Center)</h3>
+    <p>The first three letters tell you which USCIS service center or digital system initiated your case record:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Prefix</th>
+          <th>Facility / System Name</th>
+          <th>Typical Case Types Handled</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>IOE</strong></td>
+          <td>USCIS Electronic Immigration System</td>
+          <td>All online filings plus paper packets scanned into digital Lockbox workflows (I-130, I-485, N-400, I-765).</td>
+        </tr>
+        <tr>
+          <td><strong>MSC</strong></td>
+          <td>National Benefits Center (NBC)</td>
+          <td>Family-based adjustment of status pre-processing, EADs, and Advance Parole prior to Field Office transfer.</td>
+        </tr>
+        <tr>
+          <td><strong>EAC</strong></td>
+          <td>Vermont Service Center</td>
+          <td>Humanitarian petitions, VAWA self-petitions, U/T visas, and select temporary worker extensions.</td>
+        </tr>
+        <tr>
+          <td><strong>WAC</strong></td>
+          <td>California Service Center</td>
+          <td>Investor visas, corporate nonimmigrant classifications (H-1B, L-1, O-1), and family petitions.</td>
+        </tr>
+        <tr>
+          <td><strong>LIN</strong></td>
+          <td>Nebraska Service Center</td>
+          <td>Employment-based immigrant petitions (Form I-140), asylum-related adjustments, and renewals.</td>
+        </tr>
+        <tr>
+          <td><strong>SRC</strong></td>
+          <td>Texas Service Center</td>
+          <td>Employment-based green card filings, TPS applications, and regional workloads.</td>
+        </tr>
+        <tr>
+          <td><strong>YSC</strong></td>
+          <td>Potomac Service Center</td>
+          <td>F-1 student OPT/STEM work permits and backlogged relative petitions.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Keep in mind that USCIS frequently transfers cases between centers to balance workloads. Even if your receipt begins with <code>MSC</code> or <code>WAC</code>, your file may later move to another center or a local Field Office without changing your original 13-character receipt number.</p>
+
+    <h3>Segment 2: The Two-Digit Fiscal Year</h3>
+    <p>The fourth and fifth characters identify the federal fiscal year in which the case was created. Because the U.S. government fiscal calendar runs from <strong>October 1 through September 30</strong>, an application logged in November 2025 carries the fiscal year digits <code>26</code> (Fiscal Year 2026). For electronic <code>IOE</code> cases, characters four and five commonly appear as <code>09</code> to signify the digital intake stream.</p>
+
+    <h3>Segment 3: The Computer Workday</h3>
+    <p>For regional centers (EAC, WAC, LIN, SRC), digits six through eight indicate the specific federal working day within that fiscal year when your case was opened. Workday <code>001</code> is the first business day of October, excluding weekends and federal holidays.</p>
+
+    <h3>Segment 4: The Case Sequence Number</h3>
+    <p>The final five digits represent the sequential order of your application among all cases opened at that facility on that specific workday.</p>
+
+    <figure>
+      <img src="images/hero.jpg" alt="Applicant reviewing immigration case status updates on a laptop">
+      <figcaption>Checking your status through official channels prevents surprises and keeps you ahead of RFE deadlines.</figcaption>
+    </figure>
+
+    <h2>3. How to Check Your Case Status Online Safely and Accurately</h2>
+    <p>Once you have your 13-character identifier, checking your case status takes less than thirty seconds:</p>
+    <ol>
+      <li><strong>Use the Official Federal Portal:</strong> Navigate directly to <code>egov.uscis.gov</code>. Always verify the <code>.gov</code> domain so you never share sensitive case details with unauthorized third-party websites that charge fees for free public lookups.</li>
+      <li><strong>Type Without Punctuation:</strong> Enter all 13 characters continuously with no hyphens or spaces (for example, <code>IOE0926184930</code>).</li>
+      <li><strong>Read Beyond the Headline:</strong> After clicking <em>Check Status</em>, read the full explanatory paragraph beneath the bold title. It lists the exact date of the latest action and whether USCIS mailed a notice you need to watch for.</li>
+      <li><strong>Link Your myUSCIS Account:</strong> Whenever possible, add your receipt number to a free myUSCIS account. Digital accounts often display PDF copies of notices in the Documents tab days before paper mail reaches your mailbox.</li>
+    </ol>
+
+    <div class="note-box">
+      <strong>Practical Reference:</strong> For applicants who want a clear, plain-language walkthrough of receipt number decoding, service center timelines, and status message meanings, <a href="https://casestatuscompass.com/">casestatuscompass.com/</a> provides independent guides designed to help you understand every step of the USCIS tracking process.
+    </div>
+
+    <h2>4. Decoding the Most Common USCIS Status Messages</h2>
+    <p>Seeing a status change on your screen can spark immediate relief—or sudden panic—depending on the wording. Below is what the most common automated messages mean in real operational terms.</p>
+
+    <h3>"Case Was Received and A Receipt Notice Was Sent"</h3>
+    <p>Your filing packet passed intake review, your payment cleared, and Form I-797C is on its way via USPS. If more than 30 business days pass without physical delivery, submit an e-Request for a non-delivery of notice.</p>
+
+    <h3>"Biometrics Appointment Was Scheduled"</h3>
+    <p>USCIS has booked your fingerprinting and photograph appointment at a local Application Support Center (ASC). Missing a biometrics appointment without rescheduling in advance can result in administrative denial for abandonment, so watch your mail closely for the notice.</p>
+
+    <h3>"Case Is Being Actively Reviewed by USCIS"</h3>
+    <p>This update usually appears right after your biometrics are captured or when an officer opens your electronic file. Despite the encouraging wording, it does not mean approval is hours away. Cases routinely remain in "active review" for months while background checks clear or while waiting in a local Field Office queue.</p>
+
+    <h3>"Request for Additional Evidence Was Sent" (RFE)</h3>
+    <p>The reviewing officer found missing mandatory documentation or insufficient proof of eligibility. Common triggers include missing tax transcripts for Form I-864, incomplete birth certificate translations, or weak evidence of a bona fide marriage. Every RFE carries a strict deadline—often 30 to 87 days. Respond thoroughly in a single organized packet before the cutoff date.</p>
+
+    <h3>"Notice Explaining USCIS Actions Was Mailed" (NOID)</h3>
+    <p>A Notice of Intent to Deny (NOID) is far more urgent than a standard RFE. It means the adjudicator has identified preliminary legal grounds to deny your petition unless you submit persuasive rebuttal evidence within a tight timeframe (typically 30 days). Seeking immediate advice from an immigration attorney is strongly recommended.</p>
+
+    <h3>"Interview Was Scheduled"</h3>
+    <p>Your file has reached a local Field Office and an in-person interview date has been assigned. Review your appointment notice carefully for the required checklist of original civil documents, updated financial records, and supporting relationship or employment evidence.</p>
+
+    <h3>"Case Was Approved" &amp; "Card Was Produced"</h3>
+    <p>Once approved, USCIS mails Form I-797 Approval Notice. If your application grants a physical card (such as an EAD or Permanent Resident Card), your status updates to <em>Card Was Produced</em> and then <em>Card Was Picked Up by the United States Postal Service</em>, often accompanied by a USPS tracking number.</p>
+
+    <figure>
+      <img src="images/timeline.jpg" alt="Step-by-step immigration approval timeline from filing to green card">
+      <figcaption>From intake receipt to biometrics, review, and card production, each stage has distinct timelines and actions.</figcaption>
+    </figure>
+
+    <h2>5. How to Handle a Case That Seems Stuck Beyond Normal Processing Times</h2>
+    <p>One of the hardest parts of immigration waiting is seeing applicants who filed after you receive approvals while your own status stays frozen. Before assuming something is wrong, follow a structured escalation path:</p>
+
+    <ol>
+      <li><strong>Check the 80th-Percentile Processing Time:</strong> Visit the official USCIS Processing Times page and select your form, category, and service center. USCIS reports how long it took to finish 80% of cases over the past six months and displays a <em>"Receipt date for a case inquiry."</em></li>
+      <li><strong>Submit an Electronic e-Request:</strong> If your Received Date is older than the posted inquiry date, file an e-Request under <em>"Case outside normal processing time."</em> Keep the confirmation number; USCIS normally responds in writing within 15 to 30 days.</li>
+      <li><strong>Contact the USCIS Contact Center:</strong> Call <code>1-800-375-5283</code>. Tier 1 agents view the same public status you see, so if your file has a genuine administrative error or severe delay, request an escalation to a <strong>Tier 2 Officer</strong>.</li>
+      <li><strong>Request Congressional Assistance:</strong> Your U.S. Representative or U.S. Senator's office has dedicated constituent caseworkers who can submit formal liaison inquiries to USCIS after you sign a Privacy Release Form.</li>
+      <li><strong>CIS Ombudsman (DHS Form 7001):</strong> When standard agency channels fail to resolve an administrative bottleneck, the Citizenship and Immigration Services Ombudsman can independently review your case.</li>
+    </ol>
+
+    <h2>6. Five Procedural Mistakes That Can Derail a Pending Case</h2>
+    <ul>
+      <li><strong>Failing to Report a Move (Form AR-11):</strong> Non-citizens must notify USCIS within 10 days of changing residential addresses. USPS mail forwarding does <em>not</em> forward official USCIS envelopes marked "Return Service Requested."</li>
+      <li><strong>Ignoring Digital Notices:</strong> Relying only on paper mail can cost you weeks of response time on an RFE if mail delivery is delayed.</li>
+      <li><strong>Traveling Abroad Without Advance Parole:</strong> Departing the United States while Form I-485 is pending—without an approved Form I-131 Advance Parole document or valid dual-intent H-1B/L-1 status—automatically abandons your green card application.</li>
+      <li><strong>Missing an RFE Deadline:</strong> USCIS does not grant extensions for late RFE responses. Always send responses via a trackable courier and keep delivery receipts.</li>
+      <li><strong>Trusting Fraudulent Scammers:</strong> USCIS never demands payment by phone, gift card, wire transfer, or cryptocurrency.</li>
+    </ul>
+
+    <h2>7. Frequently Asked Questions</h2>
+
+    <h3>Can I track my case if I lost my Form I-797C receipt notice?</h3>
+    <p>Yes, if you can recover the 13-character number. Check the back image of your cashed filing-fee check in your online bank statement—USCIS often stamps the receipt number on the endorsement line. You can also check your myUSCIS account or call the USCIS Contact Center to verify your identity.</p>
+
+    <h3>Why did my status switch back to an earlier message?</h3>
+    <p>Temporary status rollbacks usually happen when a case is transferred between service centers for workload balancing, or when an interview is rescheduled due to local Field Office availability.</p>
+
+    <h3>Does an approved Form I-130 or I-140 mean I get my green card right away?</h3>
+    <p>Not always. Approving an I-130 or I-140 confirms eligibility, but if your category is subject to annual visa caps, you must wait until your <strong>Priority Date</strong> becomes current in the Department of State Visa Bulletin before Form I-485 or consular processing can be finalized.</p>
+
+    <h2>Final Thoughts</h2>
+    <p>Your 13-character USCIS receipt number is far more than a tracking code—it is the roadmap to how your immigration filing is routed and adjudicated. By learning how to decode its prefixes, monitoring official updates consistently, and acting promptly whenever an RFE or address change arises, you protect your application from avoidable delays and move toward approval with clarity.</p>
+  </main>
+
+  <footer>
+    <p>Educational Immigration Guide &bull; Always confirm official rules and timelines on USCIS.gov.</p>
+  </footer>
+</body>
+</html>
